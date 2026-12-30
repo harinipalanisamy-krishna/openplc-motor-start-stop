@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "name": "Motor_Start_Stop",
+    "type": "plc-project"
+  },
+  "data": {
+    "dataTypes": [],
+    "globalVariableLists": [],
+    "pous": [],
+    "configuration": {
+      "resource": {
+        "tasks": [
+          {
+            "name": "task0",
+            "triggering": "Cyclic",
+            "interval": "T#20ms",
+            "priority": 1
+          }
+        ],
+        "instances": [
+          {
+            "name": "instance0",
+            "program": "main",
+            "task": "task0"
+          }
+        ],
+        "globalVariables": []
+      }
+    },
+    "libraries": [],
+    "debugVariables": {
+      "pous": {
+        "main": [
+          "Start_Fwd",
+          "Start_Rev",
+          "Stop_OK",
+          "EStop_OK",
+          "OL_OK",
+          "Motor_Fwd",
+          "Motor_Rev",
+          "Run_Lamp",
+          "Fault_Lamp"
+        ]
+      }
+    }
+  }
+}
