@@ -3,11 +3,10 @@
 Forward/reverse motor starter with seal-in, interlock, emergency stop and overload protection. Built and tested in the **OpenPLC Editor simulator**.
 
 > This is a simulation. It has not been tested on physical PLC hardware.
+> 
 
 ## Ladder diagram
-
 ![Ladder diagram in OpenPLC Editor](images/ladder_openplc.png)
-
 ## Inputs and outputs
 
 | Name | Address | Type | Meaning |
@@ -154,7 +153,8 @@ Click a test to see its screenshot.
 2. Open the folder in OpenPLC Editor.
 3. Click the Play button to start the built-in simulator.
 4. Force the inputs True or False to test.
+   
 
 ## Tools used
 
-OpenPLC Editor, Ladder Diagram (LD)
+OpenPLC Editor, Ladder Diagram (LD).
